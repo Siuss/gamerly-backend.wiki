@@ -1,4 +1,4 @@
-Spring Boot y Spring Security no tienen un sistema de envío de correos electrónicos integrado directamente, pero Spring Boot facilita la integración con bibliotecas de envío de correos electrónicos como **JavaMail** o **Spring's JavaMailSender**. Esto te permite enviar correos electrónicos desde tu aplicación implementada en Kotlin.
+Spring Boot y Spring Security no tienen un sistema de envío de correos electrónicos integrado directamente, pero Spring Boot facilita la integración con librerías de envío de correos electrónicos como **JavaMail** o **Spring's JavaMailSender**. Esto te permite enviar correos electrónicos desde tu aplicación implementada en Kotlin.
 
 ### Documentación Oficial
 La documentación oficial de Spring Boot sobre el envío de correos electrónicos se encuentra aquí:
@@ -87,7 +87,7 @@ Este es un ejemplo básico y una investigación sobre el tema, debe personalizad
 
 ---
 
-Las bibliotecas mencionadas (**JavaMail** y **Spring's JavaMailSender**) no son las únicas opciones para enviar correos electrónicos en un proyecto de Spring Boot con Kotlin. Existen otras bibliotecas y servicios que también permiten realizar estas tareas, cada una con sus propias ventajas y características. Estás son algunas alternativas populares:
+Las librerías mencionadas (**JavaMail** y **Spring's JavaMailSender**) no son las únicas opciones para enviar correos electrónicos en un proyecto de Spring Boot con Kotlin. Existen otras librerías y servicios que también permiten realizar estas tareas, cada una con sus propias ventajas y características. Estás son algunas alternativas populares:
 
 ---
 
